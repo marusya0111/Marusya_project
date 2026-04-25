@@ -1,5 +1,4 @@
 environs == 15.0.1
 aiogram == 3.27.0
-
 #pip freeze
 
