@@ -1,3 +1,5 @@
+import asyncio
+from create_task import create_task_function
 from aiogram import Bot, Dispatcher
 from aiogram.filters import Command
 from aiogram.types import Message
@@ -11,14 +13,14 @@ from handlers.infa import router as infa_router
 async def main():
     bot = Bot(token = BOT_TOKEN)
     dp = Dispatcher()
+     #bot.send_message(id,text)
 
     dp.include_router(start_router)
     dp.include_router(infa_router)
-
+    asyncio.create_task(create_task_function(bot))
 
     print("[LOG] Запуск бота")
     await dp.start_polling(bot) #начинай отслеживать события в боте
-
-run(main())
-
-
+if "__main__" == __name__:
+    run(main())
+    f"{now.day}.{now.month}"

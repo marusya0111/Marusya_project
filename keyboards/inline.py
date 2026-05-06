@@ -5,3 +5,6 @@ bots_source_button = InlineKeyboardButton(text = "Откуда берётся и
 
 infa_keyboard = InlineKeyboardMarkup(inline_keyboard=[[bots_goal_button],[bots_source_button]])
 
+
+subscription_button = InlineKeyboardButton(text = "*Подписка*", callback_data="subscription_button")
+podpiska_keyboard = InlineKeyboardMarkup(inline_keyboard=[[subscription_button]])
