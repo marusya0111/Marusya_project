@@ -22,7 +22,7 @@ MONTHS_RU = {
 HEADERS = {
     "User-Agent": "WikiFactBot/1.0 (your_email@example.com)"
 }
-
+#gtg
 
 def get_wiki_fact_by_date(date_str: str) -> str | None:
     day, month = map(int, date_str.split(".")[:2]) #Подгоняем под нужный формат дату

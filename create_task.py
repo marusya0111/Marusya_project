@@ -14,4 +14,4 @@ async def create_task_function(bot):
             # bot.send_message()
 #запись индефикаторов пользоватклей
 #with open("user_ids.txt", mode = "w+")as f :
-    #f.write(message.from_user.id+ "\n")
+    #f.write(message.from_user.id+ "\n")r3r

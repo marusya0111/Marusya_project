@@ -25,4 +25,4 @@ async def start_handler(message: Message):
             text="С помощью кнопки *факт* ты сможешь получать рандоную информацию",
             reply_markup= start_keyboard
         )
-
+#fff

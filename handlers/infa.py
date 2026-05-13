@@ -39,7 +39,7 @@ async def subscription_button_handler(callback: CallbackQuery):
     print(f"[LOG] пользователь {callback.from_user.id} нажал команду subscription  ")
     await callback.message.answer(
         text="Ты активировал/а кнопку подписки")
-
+#gtg
 @router.callback_query(F.data.startswith("start_button"))
 async def start_button_handler(callback: CallbackQuery):
     print(f"[LOG] пользователь {callback.from_user.id} нажал команду start_button  ")

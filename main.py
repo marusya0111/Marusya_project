@@ -24,3 +24,4 @@ async def main():
 if "__main__" == __name__:
     run(main())
     # f"{now.day}.{now.month}"
+    #ugffrfru
