@@ -8,3 +8,7 @@ infa_keyboard = InlineKeyboardMarkup(inline_keyboard=[[bots_goal_button],[bots_s
 
 subscription_button = InlineKeyboardButton(text = "*Подписка*", callback_data="subscription_button")
 podpiska_keyboard = InlineKeyboardMarkup(inline_keyboard=[[subscription_button]])
+
+
+start_button = InlineKeyboardButton(text = "*Факт*", callback_data="start_button")
+start_keyboard = InlineKeyboardMarkup(inline_keyboard=[[start_button]])

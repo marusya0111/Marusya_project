@@ -58,4 +58,3 @@ def get_wiki_fact_by_date(date_str: str) -> str | None:
 
 
 # пример
-print(get_wiki_fact_by_date("01.01"))
